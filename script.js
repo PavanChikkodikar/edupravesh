@@ -4,7 +4,7 @@
 
 // ---- Settings: replace with the real WhatsApp number ----
 // Country code + number, digits only, no "+" or spaces. Example: "919876543210"
-const WHATSAPP_NUMBER = "WHATSAPP_NUMBER";
+const WHATSAPP_NUMBER = "917411195079";
 
 (function () {
   "use strict";

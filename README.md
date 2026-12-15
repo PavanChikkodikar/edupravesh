@@ -17,19 +17,14 @@ Plain HTML, CSS and vanilla JavaScript. No frameworks and no build step. It is h
 
 Open `index.html` in a browser. That's it.
 
-## Placeholders to replace
+## Contact details and where they live
 
-Search the project for these and replace them with real details:
-
-| Placeholder | Where | Notes |
-|---|---|---|
-| `WHATSAPP_NUMBER` | `script.js` (top) | Digits only with country code, e.g. `919876543210` |
-| `PHONE_NUMBER` | `index.html` (contact) | Used in both the `tel:` link and the visible text |
-| `EMAIL_ADDRESS` | `index.html` (contact) | Used in both the `mailto:` link and the visible text |
-| `OFFICE_ADDRESS` | `index.html` (contact) | |
-| `OFFICE_HOURS` | `index.html` (contact) | |
-| `GITHUB_USERNAME` | `index.html` (`<head>`) | In the canonical URL and Open Graph tags. WhatsApp needs the full URL to show the preview image |
-| `images/founder.jpg` | `images/` | Replace with a real square photo (600×600 or larger), same file name |
+| Detail | Where |
+|---|---|
+| WhatsApp number | `WHATSAPP_NUMBER` at the top of `script.js` (digits with country code, e.g. `917411195079`) |
+| Phone, email, office address, hours | Contact section of `index.html` |
+| Site URL (`pavanchikkodikar.github.io/edupravesh`) | Canonical and Open Graph tags in the `<head>` of `index.html` |
+| Founder photo | `images/founder.jpg` is still a placeholder: replace with a real square photo (600×600 or larger), same file name |
 
 The testimonials are labelled **Sample testimonials**. Replace them with real reviews, and only then remove the "Sample" labels.
 
